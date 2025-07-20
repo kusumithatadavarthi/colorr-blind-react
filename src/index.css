@@ -5,9 +5,88 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-color:rgb(213, 236, 194);
 }
+#header{
+  top: 0;
+ 
+  padding: 5px;
+ text-align: center;
+ color: black;
+ justify-content: center;
+}
+#butt{
+  display: flex;
+  align-items: end;
+  justify-content: end;
+  margin-right:75px;
+  
+}
+#normal{
+  background-color: #F69B55;
+  border: none;
+  padding: 20px;
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+  color: black;
+  border-radius: 10px;
+}
+#colorblind{
+  background-color: black;
+  border: none;
+  padding: 20px;
+
+  color: white;
+  border-radius: 10px;
+}
+#main{
+  display: flex;
+  flex-direction: row;
+  
+  align-items: center;
+  justify-content: center;
+  margin-top: 80px;
+  gap: 2rem;
+}
+.cards{
+  width: 300px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid rgba(0, 0, 0,0.5);
+  justify-content: center;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 10px;
+  background-color: blanchedalmond;
+}
+.cardu{
+  background-color: white;
+  color: black;
+  width: 300px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid black;
+  justify-content: center;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 10px;
+}
+.cards img{
+  width: 200px;
+  height: 200px;
+}
+.chan{
+  background-color:rgb(226, 165, 165);
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+.chang{
+ background-color:gray;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: bold;
 }
